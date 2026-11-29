@@ -8,7 +8,7 @@
         "blog": "",
         "followers": 5,
         "following": 1,
-        "public_repos": 27
+        "public_repos": 28
     },
     "total_stars": 7,
     "languages": {
@@ -87,6 +87,13 @@
             "forks": 0,
             "language": "HTML",
             "url": "https://github.com/ambuj1211/chat_app"
+        },
+        {
+            "name": "CodeScope",
+            "stars": 0,
+            "forks": 0,
+            "language": null,
+            "url": "https://github.com/ambuj1211/CodeScope"
         },
         {
             "name": "dev-radar",
