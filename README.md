@@ -347,10 +347,10 @@ Collection of LeetCode solutions implemented in C++ with optimized approaches.
 - **Jupyter Notebook** — 5851874 bytes
 
 
-- **JavaScript** — 3764614 bytes
+- **JavaScript** — 3753596 bytes
 
 
-- **HTML** — 1372926 bytes
+- **HTML** — 1349741 bytes
 
 
 - **C++** — 844435 bytes
@@ -359,7 +359,7 @@ Collection of LeetCode solutions implemented in C++ with optimized approaches.
 - **Python** — 450423 bytes
 
 
-- **CSS** — 364304 bytes
+- **CSS** — 363937 bytes
 
 
 - **TypeScript** — 119904 bytes

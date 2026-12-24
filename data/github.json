@@ -8,16 +8,16 @@
         "blog": "",
         "followers": 5,
         "following": 1,
-        "public_repos": 28
+        "public_repos": 26
     },
     "total_stars": 7,
     "languages": {
         "Jupyter Notebook": 5851874,
-        "JavaScript": 3764614,
-        "HTML": 1372926,
+        "JavaScript": 3753596,
+        "HTML": 1349741,
         "C++": 844435,
         "Python": 450423,
-        "CSS": 364304,
+        "CSS": 363937,
         "TypeScript": 119904,
         "CMake": 23897,
         "C": 8004,
@@ -126,13 +126,6 @@
             "url": "https://github.com/ambuj1211/github-readme-stats"
         },
         {
-            "name": "Happy-birthday",
-            "stars": 0,
-            "forks": 0,
-            "language": "JavaScript",
-            "url": "https://github.com/ambuj1211/Happy-birthday"
-        },
-        {
             "name": "Ml-Assignment",
             "stars": 0,
             "forks": 0,
@@ -187,13 +180,6 @@
             "forks": 0,
             "language": "Python",
             "url": "https://github.com/ambuj1211/secure-high-throughput-transaction-platform"
-        },
-        {
-            "name": "sorry_love",
-            "stars": 0,
-            "forks": 0,
-            "language": "HTML",
-            "url": "https://github.com/ambuj1211/sorry_love"
         },
         {
             "name": "TeachHinglish",
